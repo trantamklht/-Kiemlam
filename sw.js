@@ -12,12 +12,12 @@
 // - A new deploy's worker waits until the page asks it to take over (the "new version" notice in
 //   index.html) or every RustGIS window has closed, so the app never changes under the user.
 
-const VERSION = "8cdc566444d7d48c";
+const VERSION = "88c737f4d9cc6259";
 const SHELL = [
   "index.html",
   "manifest.webmanifest",
-  "rustgis-web-679dc0e1516ebae7.js",
-  "rustgis-web-679dc0e1516ebae7_bg.wasm",
+  "rustgis-web-bddd33720ce0e3f4.js",
+  "rustgis-web-bddd33720ce0e3f4_bg.wasm",
   "snippets/rustgis-web-78b73f8c13a26ca9/inline0.js",
 ];
 // The icons and the loading logo, served from rustgis-assets: cached when reachable, but never
