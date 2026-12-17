@@ -16,8 +16,8 @@
   <meta name="apple-mobile-web-app-title" content="KiemlamGIS">
   
 <script type="module">
-import init, * as bindings from './rustgis-web-bddd33720ce0e3f4.js';
-const wasm = await init({ module_or_path: './rustgis-web-bddd33720ce0e3f4_bg.wasm' });
+import init, * as bindings from './rustgis-web-ab9c83684a749f36.js';
+const wasm = await init({ module_or_path: './rustgis-web-ab9c83684a749f36_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -43,7 +43,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     #rustgis_update button { font: inherit; padding: 4px 12px; border: 0; border-radius: 6px; background: #2e7d32; color: #fff; cursor: pointer; }
     #rustgis_update button.dismiss { background: transparent; color: #aab2bf; padding: 4px 6px; }
   </style>
-<link rel="modulepreload" href="./rustgis-web-bddd33720ce0e3f4.js" crossorigin="anonymous" integrity="sha384-g6WuVr20an6q8QizskAW11gDIMd3GASg40T0+BjW/4TIjR7dcvyK0K4oQCRUBpjW"><link rel="modulepreload" href="./snippets/rustgis-web-78b73f8c13a26ca9/inline0.js" crossorigin="anonymous" integrity="sha384-ClvjitsGyS7HsPRTgjtwRqaWUwYqYBFMOjcxv2VAMOKH8JlMMiFXUMZWcqautnNv"><link rel="preload" href="./rustgis-web-bddd33720ce0e3f4_bg.wasm" crossorigin="anonymous" integrity="sha384-vXrdFOaTBZEdEz3+gGs0cO+ZLcWbbkrAVWJVapkyIwULA20I3a46xTlmgJZ+Kyl5" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./rustgis-web-ab9c83684a749f36.js" crossorigin="anonymous" integrity="sha384-GF4ByXQvmo1oDpNgTt3K+nsamryjrtMnpQ3/Vw51QEcf5rYAZelp6CRO1wP+ICf3"><link rel="modulepreload" href="./snippets/rustgis-web-78b73f8c13a26ca9/inline0.js" crossorigin="anonymous" integrity="sha384-ClvjitsGyS7HsPRTgjtwRqaWUwYqYBFMOjcxv2VAMOKH8JlMMiFXUMZWcqautnNv"><link rel="preload" href="./rustgis-web-ab9c83684a749f36_bg.wasm" crossorigin="anonymous" integrity="sha384-95avxkcU6iXnwg5bUkBA/9zosnWLY2Fix2uyZcdHIRislS/fUMDy5fQ0A7CkTJYd" as="fetch" type="application/wasm"></head>
 <body>
   <canvas id="rustgis_canvas"></canvas>
   <div id="rustgis_loading"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Emblem_of_Vietnam_Forest_Ranger.svg/512px-Emblem_of_Vietnam_Forest_Ranger.svg.png" alt="Kiểm lâm"><div>Đang tải KiemlamGIS&hellip;</div></div>
